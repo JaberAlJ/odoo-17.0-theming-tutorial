@@ -224,3 +224,5 @@ __marimo__/
 
 # Odoo core source code
 odoo-17.0/
+
+.idea/
