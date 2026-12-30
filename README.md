@@ -35,7 +35,7 @@ python -m venv venv
 ### 3. Install Odoo requirements
 
 ```bash
-pip install -r odoo-17.0/requirements.txt
+pip install -r odoo/requirements.txt
 ```
 
 ## Running Odoo
@@ -72,21 +72,21 @@ pip install -r odoo-17.0/requirements.txt
 > Linux
 > 
 > ```bash
-> ./odoo-17.0/odoo-bin --addons-path="odoo-17.0/addons,odoo-17.0/odoo/addons,custom_addons" -d theming_db -i base --dev xml
+> ./odoo/odoo-bin --addons-path="odoo/addons,odoo/odoo/addons,custom_addons" -d theming_db -i base --dev xml
 > ```
 
 > Win
 > 
 > ```bash
-> python odoo-17.0\odoo-bin --addons-path="odoo-17.0\addons,odoo-17.0\odoo\addons,custom_addons" -d theming_db --db_user=odoo --db_password=odoo -i base --dev xml
+> python odoo\odoo-bin --addons-path="odoo\addons,odoo\odoo\addons,custom_addons" -d theming_db --db_user=odoo --db_password=odoo -i base --dev xml
 > ```
 
 > OR configure IDE configuration.
 > 
 > Set the following:
 >   - The `venv`
->   - The script path `odoo-17.0/odoo-bin`
->   - The script parameters `-c C:\Users\...\odoo-17.0-theming-tutorial\odoo.conf -i base`
+>   - The script path `odoo/odoo-bin`
+>   - The script parameters `-c odoo.conf -i base`
 
 ## Log in to Odoo
 
